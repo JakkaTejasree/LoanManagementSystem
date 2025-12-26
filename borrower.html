@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Borrower Portal</title>
+  <link rel="stylesheet" href="borrower.css" />
+</head>
+<body>
+  <header>
+    <h1>Loan Management System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="admin.html">Admin</a>
+      <a href="lender.html">Lender</a>
+      <a href="borrower.html" class="active">Borrower</a>
+      <a href="analyst.html">Financial Analyst</a>
+    </nav>
+  </header>
+  <section>
+    <div class="container">
+      <h2>Welcome, Borrower!</h2>
+      <p>Apply for loans, track payments, and view loan details.</p>
+      <form>
+        <div class="input-box">
+          <label for="loanAmount">Loan Amount</label>
+          <input type="number" id="loanAmount" placeholder="Enter loan amount" required />
+        </div>
+
+        <div class="input-box">
+          <label for="loanTerm">Loan Term (months)</label>
+          <input type="number" id="loanTerm" placeholder="Enter term" required />
+        </div>
+
+        <div class="input-box">
+          <label for="loanPurpose">Purpose</label>
+          <input type="text" id="loanPurpose" placeholder="Enter purpose" required />
+        </div>
+
+        <button type="submit" class="btn">Apply for Loan</button>
+      </form>
+      <div class="loanServices">
+        <button class="btn">Track Payments</button>
+        <button class="btn">View Loan Details</button>
+      </div>
+    </div>
+  </section>
+  <footer>Designed by Team</footer>
+</body>
+</html>

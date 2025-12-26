@@ -1,0 +1,121 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: rgb(126, 185, 230);
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background-color: rgb(4, 65, 102);
+  color: white;
+  text-align: center;
+  padding: 10px 0 5px;
+}
+header h1 {
+  margin: 5px 0;
+  font-size: 28px;
+}
+nav {
+  margin-top: 5px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #d1e0ff;
+}
+nav a.active {
+  text-decoration: underline;
+}
+section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+.container {
+  background: rgb(71, 107, 130);
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.container h2 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 24px;
+}
+.container p {
+  margin-bottom: 25px;
+  color: #e0e0e0;
+  font-size: 15px;
+}
+.input-box {
+  margin-bottom: 20px;
+  text-align: left;
+}
+.input-box label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #fff;
+}
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+.input-box input:focus {
+  border-color: rgb(101, 193, 224);
+  box-shadow: 0 0 4px rgba(0,128,128,0.3);
+}
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: rgb(133, 205, 230);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+.btn:hover {
+  background: rgb(7, 82, 107);
+  color: #fff;
+}
+.loanServices {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+.loan.services .btn {
+  background: rgb(7, 82, 107);
+}
+.loan.services .btn:hover {
+  background: rgb(133, 205, 230);
+  color: #000;
+}
+footer {
+  background-color: rgb(4, 65, 102);
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+  width: 100%;
+}
